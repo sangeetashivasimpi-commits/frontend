@@ -1,0 +1,17 @@
+.image{
+    margin-top: 5%;
+    height: 400px;
+    width: 2000px;
+
+}
+.media{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin: 10px;
+    justify-content: center;
+    background-color:  rgb(160, 151, 151);
+}
+.nano{
+    flex-direction: column;
+}
